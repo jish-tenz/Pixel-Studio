@@ -1,0 +1,1000 @@
+/* ============================================================
+   pages.css  —  Pixel Studio
+   All page-specific styles extracted from inline style=""
+   attributes across index.php, portfolio.php, services.php,
+   store.php, login.php, about.php
+   Link this AFTER style.css in includes/header.php
+   ============================================================ */
+
+/* ══════════════════════════════════════════════════════════
+   SHARED / UTILITY CLASSES
+══════════════════════════════════════════════════════════ */
+
+/* Carousel hint text */
+.carousel-hint {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+/* Hero tagline small text above main heading */
+.hero-intro-tag {
+  color: var(--text-muted);
+  max-width: 500px;
+  margin: 1rem auto 0;
+  font-size: 0.95rem;
+}
+
+/* Muted paragraph intro used under section headings */
+.section-intro {
+  color: var(--text-muted);
+  max-width: 660px;
+  font-size: 0.95rem;
+}
+
+.section-intro--sm {
+  color: var(--text-muted);
+  max-width: 640px;
+  font-size: 0.9rem;
+}
+
+.section-intro--xs {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Standard muted body paragraph */
+.text-body-muted {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin: 1.5rem 0;
+}
+
+/* Mono small label */
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Section divider centred */
+.section-divider--center {
+  margin: 0.5rem auto 1.5rem;
+}
+
+/* bg-card section */
+.section-bg-card {
+  background: var(--bg-card);
+}
+
+/* ══════════════════════════════════════════════════════════
+   index.php — HOME PAGE
+══════════════════════════════════════════════════════════ */
+
+/* Carousel slide images */
+.carousel-slide-img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+/* Intro section */
+.intro-desc {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin: 1.5rem 0;
+}
+
+/* CTA button row */
+.intro-cta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Video wrapper */
+.video-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.video-wrapper video {
+  display: block;
+  background: #000;
+  width: 100%;
+}
+
+.video-caption {
+  background: var(--bg-card);
+  padding: 0.75rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Featured project cards */
+.project-card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.project-card-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  margin: 0.75rem 0 0.5rem;
+}
+
+.project-card-desc {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.project-card-link {
+  font-size: 0.72rem;
+  padding: 0.5rem 1.2rem;
+}
+
+/* Skills unordered list */
+.skill-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skill-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.skill-bullet {
+  color: var(--accent-red);
+  font-family: var(--font-mono);
+}
+
+/* Process ordered list */
+.process-list {
+  padding-left: 1.5rem;
+}
+
+.process-list li {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+/* Stats band */
+.stats-band {
+  background: var(--accent-red);
+  padding: 3rem 0;
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+}
+
+/* ══════════════════════════════════════════════════════════
+   portfolio.php — PORTFOLIO PAGE
+══════════════════════════════════════════════════════════ */
+
+/* Portfolio item image wrapper */
+.portfolio-img-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.portfolio-img-wrap img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.portfolio-img-wrap img:hover {
+  transform: scale(1.06);
+}
+
+.portfolio-badge-overlay {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.portfolio-item-meta {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--accent-cyan);
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.portfolio-item-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.portfolio-item-desc {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* Table section intro */
+.table-intro {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Table cell styles */
+.td-id {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.td-code {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.td-year {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.td-price-gold {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-gold);
+}
+
+/* Commission ordered list */
+.commission-list {
+  padding-left: 1.5rem;
+  line-height: 2;
+}
+
+.commission-list li {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Highlight stat items */
+.highlight-list {
+  list-style: none;
+  padding: 0;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+
+.highlight-number {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  min-width: 60px;
+  text-align: center;
+}
+
+.highlight-number--red   { color: var(--accent-red); }
+.highlight-number--cyan  { color: var(--accent-cyan); }
+.highlight-number--green { color: var(--accent-green); }
+.highlight-number--gold  { color: var(--accent-gold); }
+
+.highlight-text {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+/* Resources section intro */
+.resources-intro {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Resource card link */
+.resource-icon {
+  font-size: 1.8rem;
+  color: var(--accent-cyan);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.resource-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  color: var(--text-primary);
+}
+
+.resource-desc {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  margin: 0.4rem 0 0;
+}
+
+/* ══════════════════════════════════════════════════════════
+   services.php — SERVICES PAGE
+══════════════════════════════════════════════════════════ */
+
+/* Service card icon */
+.service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.service-icon--red  { color: var(--accent-red); }
+.service-icon--cyan { color: var(--accent-cyan); }
+.service-icon--gold { color: var(--accent-gold); }
+
+/* Service card heading */
+.service-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+/* Service feature list */
+.service-feature-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.service-feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.service-check {
+  color: var(--accent-green);
+  flex-shrink: 0;
+}
+
+/* Service pricing footer */
+.service-pricing {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.service-pricing-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.service-price {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+}
+
+.service-price--red  { color: var(--accent-red); }
+.service-price--cyan { color: var(--accent-cyan); }
+.service-price--gold { color: var(--accent-gold); }
+
+.service-quote-btn {
+  font-size: 0.75rem;
+  padding: 0.6rem 1.5rem;
+}
+
+/* Process step number */
+.process-step-number {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--accent-red);
+  opacity: 0.3;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.process-step-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.process-step-desc {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+/* Tech stack pills container */
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tech-pill {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  padding: 8px 18px;
+  border-radius: 50px;
+}
+
+/* ══════════════════════════════════════════════════════════
+   store.php — STORE / DATABASE MANAGER PAGE
+══════════════════════════════════════════════════════════ */
+
+/* Status message */
+.store-msg {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.store-msg--success {
+  background: rgba(40, 167, 69, 0.15);
+  border: 1px solid var(--accent-green);
+  color: var(--accent-green);
+}
+
+.store-msg--error {
+  background: rgba(233, 69, 96, 0.15);
+  border: 1px solid var(--accent-red);
+  color: var(--accent-red);
+}
+
+.store-msg--warning {
+  background: rgba(245, 166, 35, 0.15);
+  border: 1px solid var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+/* Table/form card container */
+.store-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+/* Modify panel has gold border to distinguish it */
+.store-panel--modify {
+  background: var(--bg-card);
+  border: 1px solid var(--accent-gold);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Sort button bar heading */
+.store-table-heading {
+  font-size: 1.8rem;
+}
+
+/* Sort buttons */
+.btn-sort {
+  font-size: 0.7rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Sort info line */
+.sort-info {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.sort-info strong {
+  color: var(--accent-cyan);
+}
+
+/* Table scroll wrapper */
+.table-scroll {
+  overflow-x: auto;
+}
+
+/* Table cell — ID column */
+.td-product-id {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Table cell — product code */
+.td-product-code {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-cyan);
+}
+
+/* Table cell — price */
+.td-product-price {
+  font-family: var(--font-mono);
+  color: var(--accent-gold);
+}
+
+/* Action buttons in table row */
+.btn-edit {
+  font-size: 0.7rem;
+  padding: 4px 10px;
+}
+
+.btn-delete {
+  font-size: 0.7rem;
+  padding: 4px 10px;
+}
+
+/* Empty table message */
+.td-empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem;
+  font-family: var(--font-mono);
+}
+
+/* Form headings */
+.form-heading {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+/* Cancel/action button row */
+.form-btn-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-cancel {
+  font-size: 0.8rem;
+  padding: 0.6rem 1rem;
+}
+
+/* Action history stack panel */
+.action-stack-panel {
+  margin-top: 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.action-stack-heading {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+}
+
+.action-stack-sub {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+.action-stack-list {
+  list-style: none;
+  padding: 0;
+}
+
+.action-stack-item {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.action-stack-clear {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-red);
+  text-decoration: none;
+}
+
+/* ══════════════════════════════════════════════════════════
+   login.php — LOGIN / REGISTER PAGE
+══════════════════════════════════════════════════════════ */
+
+/* Tab button wrapper */
+.auth-tab-wrap {
+  display: flex;
+  gap: 0;
+  margin-bottom: 0;
+}
+
+/* Auth box (holds both panels) */
+.auth-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0 0 8px 8px;
+  padding: 2rem;
+}
+
+/* Panel heading */
+.auth-heading {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.auth-heading .accent-red  { color: var(--accent-red); }
+.auth-heading .accent-cyan { color: var(--accent-cyan); }
+
+/* Success alert inside auth box */
+.auth-success {
+  display: none;
+  background: rgba(40, 167, 69, 0.15);
+  border: 1px solid var(--accent-green);
+  color: var(--accent-green);
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+/* Remember / forgot row */
+.auth-remember-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.auth-remember-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.auth-remember-label input[type="checkbox"] {
+  accent-color: var(--accent-red);
+}
+
+.auth-forgot-link {
+  color: var(--accent-cyan);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+/* Switch panel prompt text */
+.auth-switch-text {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.auth-switch-btn {
+  background: none;
+  border: none;
+  color: var(--accent-cyan);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* Password strength bar wrapper */
+.strength-wrap {
+  margin-top: 0.5rem;
+}
+
+.strength-track {
+  height: 4px;
+  background: var(--border-subtle);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.strength-bar {
+  height: 100%;
+  width: 0;
+  background: var(--accent-red);
+  border-radius: 4px;
+  transition: width 0.3s, background 0.3s;
+}
+
+.strength-text {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* ══════════════════════════════════════════════════════════
+   about.php — ABOUT & CONTACT PAGE
+══════════════════════════════════════════════════════════ */
+
+/* About section intro paragraph */
+.about-intro {
+  color: var(--text-muted);
+  max-width: 660px;
+  font-size: 0.95rem;
+}
+
+/* Team card layout */
+.team-card-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 3px solid var(--accent-red);
+}
+
+.team-member-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.2rem;
+}
+
+.team-member-role {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-cyan);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.team-member-bio {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Accessibility features section */
+.a11y-intro {
+  color: var(--text-muted);
+  max-width: 640px;
+  font-size: 0.9rem;
+}
+
+/* Accessibility feature card icon row */
+.a11y-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.a11y-icon {
+  font-size: 1.6rem;
+}
+
+.a11y-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.a11y-desc {
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+
+/* Acknowledgement of Country box */
+.aoc-box {
+  background: rgba(245, 166, 35, 0.07);
+  border: 1px solid var(--accent-gold);
+  border-radius: 12px;
+  padding: 2.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.aoc-emoji {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.aoc-heading {
+  font-size: 1.8rem;
+}
+
+.aoc-divider {
+  margin: 0.5rem auto 1.5rem;
+}
+
+.aoc-text {
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.9;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Contact section intro */
+.contact-intro {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Contact success alert */
+.contact-success {
+  display: none;
+  background: rgba(40, 167, 69, 0.15);
+  border: 1px solid var(--accent-green);
+  color: var(--accent-green);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+/* Required field note */
+.required-note {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+}
+
+.required-asterisk {
+  color: var(--accent-red);
+}
+
+/* Social links divider row */
+.social-divider {
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+/* Social icon link display */
+.footer-social-inline {
+  display: inline-flex;
+}
+
+.social-icon {
+  font-size: 1.1rem;
+}
+
+/* ══════════════════════════════════════════════════════════
+   ACCENT SPAN HELPERS (used in store.php and login.php headings)
+══════════════════════════════════════════════════════════ */
+.accent-red  { color: var(--accent-red); }
+.accent-cyan { color: var(--accent-cyan); }
+.accent-gold { color: var(--accent-gold); }
+
+/* Small badge variant — used in team skill tags */
+.ps-badge--sm {
+  font-size: 0.65rem;
+}
+
+/* Password label note text */
+.strength-text-note {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+/* Inline link colour (used in video fallback) */
+.link-cyan {
+  color: var(--accent-cyan);
+}
+
+/* ══════════════════════════════════════════════════════════
+   ACCESSIBILITY FEATURE CARD — coloured icon & badge variants
+══════════════════════════════════════════════════════════ */
+.a11y-icon--cyan  { color: var(--accent-cyan); }
+.a11y-icon--green { color: var(--accent-green); }
+.a11y-icon--gold  { color: var(--accent-gold); }
+.a11y-icon--red   { color: var(--accent-red); }
+
+/* Coloured ps-badge border/text variants for a11y cards */
+.ps-badge--cyan  { border-color: var(--accent-cyan);  color: var(--accent-cyan); }
+.ps-badge--green { border-color: var(--accent-green); color: var(--accent-green); }
+.ps-badge--gold  { border-color: var(--accent-gold);  color: var(--accent-gold); }
+.ps-badge--red   { border-color: var(--accent-red);   color: var(--accent-red); }
+
+/* ══════════════════════════════════════════════════════════
+   AUTH PANEL — hidden state (replaces inline display:none)
+   JS toggles this class off when switching tabs
+══════════════════════════════════════════════════════════ */
+.auth-panel--hidden {
+  display: none;
+}
+
+/* ══════════════════════════════════════════════════════════
+   HEADER / NAVBAR — no-inline helpers
+══════════════════════════════════════════════════════════ */
+
+/* Cyan dot in brand logo */
+.brand-dot {
+  color: var(--accent-cyan);
+}
+
+/* ══════════════════════════════════════════════════════════
+   FOOTER — no-inline helpers
+══════════════════════════════════════════════════════════ */
+
+/* Footer brand tagline paragraph */
+.footer-tagline {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  max-width: 280px;
+}
+
+/* Footer section labels (Quick Links, Follow Us) */
+.footer-section-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+/* Footer logo cyan dot */
+.footer-logo-dot {
+  color: var(--accent-cyan);
+}
+
+/* Footer Acknowledgement of Country title */
+.footer-aoc-title {
+  color: var(--accent-gold);
+}
+
+/* DB error box (replaces inline style in db.php) */
+.db-error-box {
+  background: #1a0010;
+  color: #e94560;
+  padding: 2rem;
+  font-family: monospace;
+  border: 1px solid #e94560;
+  margin: 2rem;
+}
